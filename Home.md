@@ -17,4 +17,4 @@ The end product or goal.**
 - Database(?): MySQL/PostgreSQL as database management
 
 The end product, from my expectation, would be something similar to https://visualgo.net/en .
-However, this is only my expectation. I am not experienced with web development at all so it would take some time for my to digest everything in the beginning. But for the very least, I hope my project would end up like this https://github.com/beingmartinbmc/LearnTrees . 
+However, this is only my expectation. I am not experienced with web development at all so it would take some time for me to digest everything in the beginning. But for the very least, I hope my project would end up like this https://github.com/beingmartinbmc/LearnTrees . 
