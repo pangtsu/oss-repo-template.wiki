@@ -14,7 +14,7 @@
 - Javascript/Python
 - Framework: React
 - Database(?): MySQL/PostgreSQL as database management
-Basically general web stacks stuffs/
+- Basically general web stacks stuffs
 
 **The end product or goal.**
 The end product, from my expectation, would be something similar to https://visualgo.net/en .
