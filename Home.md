@@ -10,7 +10,7 @@ I'm thinking about working on a web application related to Data Visualization. S
 - https://github.com/beingmartinbmc/LearnTrees   // my expected level
 
 **Potential technologies you will use in your project; or any ideas about how where your technology might fit.
-The end product or goal **
+The end product or goal**
 Front end: html/css
 Javascript/Python
 Framework: React
