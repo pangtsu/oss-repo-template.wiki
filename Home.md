@@ -6,7 +6,7 @@
 **Existing Software that addreses similar problems and how yours will be different or better; or examples of projects in your area of interest. Check out LinksforPossibleProjects.md in the resources area to get ideas of both.**
 - https://visualgo.net/en   // goal
 - https://www.cs.usfca.edu/~galles/visualization/source.html  // my inspiration from Data Structure class
-- https://rocksvashi.github.io/DataStructuresInJavaScript/index.html  
+- https://rocksvashi.github.io/DataStructuresInJavaScript/index.html  // my expected level
 - https://github.com/beingmartinbmc/LearnTrees   // my expected level
 
 **Potential technologies you will use in your project; or any ideas about how where your technology might fit.
@@ -17,4 +17,4 @@ The end product or goal.**
 - Database(?): MySQL/PostgreSQL as database management
 
 The end product, from my expectation, would be something similar to https://visualgo.net/en .
-However, this is only my expectation. I am not experienced with web development at all so it would take some time for me to digest everything in the beginning. But for the very least, I hope my project would end up like this https://github.com/beingmartinbmc/LearnTrees . 
+However, this is only my expectation. I am not experienced with web development at all so it would take some time for me to digest everything in the beginning. But for the very least, I hope my project would end up like this https://github.com/beingmartinbmc/LearnTrees or https://rocksvashi.github.io/DataStructuresInJavaScript/index.html. 
