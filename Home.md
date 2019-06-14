@@ -1,7 +1,7 @@
 # Possible Are of Interest
 
 **The problem area that your software is researching or a technology or technologies that you might want to explore.** 
-- I'm thinking about working on a web application related to Data Visualization. Specifically, visualizations of important data structures and algorithms (e.g., Dijkstra, Prim's MST, Topo sort, Kruskal MST, binary search tree, sortings, etc) along with tutorials and pop quizzes specifically designed for each.
+- I'm thinking about working on a web application related to Data Visualization. Specifically, visualizations of important data structures and algorithms (e.g., Dijkstra, Prim's MST, Topo sort, Kruskal MST, binary search tree, sortings, etc) along with tutorials and pop quizzes specifically designed for each. The reason why I wanna work on this is because that this would be a really good practice for the future technical interviews when it comes to job searching during my away semester. It's also a perfect chance for my to look into web development/app development.
 
 **Existing Software that addreses similar problems and how yours will be different or better; or examples of projects in your area of interest. Check out LinksforPossibleProjects.md in the resources area to get ideas of both.**
 - https://visualgo.net/en   // goal
