@@ -1,0 +1,20 @@
+# Possible Are of Interest
+
+**The problem area that your software is researching or a technology or technologies that you might want to explore.** 
+I'm thinking about working on a web application related to Data Visualization. Specifically, visualizations of important data structures and algorithms (e.g., Dijkstra, Prim's MST, Topo sort, Kruskal MST, binary search tree, sortings, etc) along with tutorials and pop quizzes specifically designed for each.
+
+**Existing Software that addreses similar problems and how yours will be different or better; or examples of projects in your area of interest. Check out LinksforPossibleProjects.md in the resources area to get ideas of both.**
+- https://visualgo.net/en   // goal
+- https://www.cs.usfca.edu/~galles/visualization/source.html  // my inspiration from Data Structure class
+- https://rocksvashi.github.io/DataStructuresInJavaScript/index.html  
+- https://github.com/beingmartinbmc/LearnTrees   // my expected level
+
+**Potential technologies you will use in your project; or any ideas about how where your technology might fit.
+The end product or goal **
+Front end: html/css
+Javascript/Python
+Framework: React
+Database(?): MySQL/PostgreSQL as database management
+
+The end product, from my expectation, would be something similar to https://visualgo.net/en .
+However, this is only my expectation. I am not experienced with web development at all so it would take some time for my to digest everything in the beginning. But for the very least, I hope my project would end up like this https://github.com/beingmartinbmc/LearnTrees . 
