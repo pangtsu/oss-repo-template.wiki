@@ -9,12 +9,12 @@
 - https://rocksvashi.github.io/DataStructuresInJavaScript/index.html  // my expected level
 - https://github.com/beingmartinbmc/LearnTrees   // my expected level
 
-**Potential technologies you will use in your project; or any ideas about how where your technology might fit.
-The end product or goal.**
+**Potential technologies you will use in your project; or any ideas about how where your technology might fit.**
 - Front end: html/css
 - Javascript/Python
 - Framework: React
 - Database(?): MySQL/PostgreSQL as database management
 
+**The end product or goal.**
 The end product, from my expectation, would be something similar to https://visualgo.net/en .
 However, this is only my expectation. I am not experienced with web development at all so it would take some time for me to digest everything in the beginning. But for the very least, I hope my project would end up like this https://github.com/beingmartinbmc/LearnTrees or https://rocksvashi.github.io/DataStructuresInJavaScript/index.html. 
